@@ -7,7 +7,7 @@ The status shows the amount, the speed, the time left and what each thread does.
 ## Threads
 
 - Between the computer's own disks, 75 % of the logical processors are used, but at most 8 threads. To and from network folders, 75 % is used without that limit.
-- Files of at least 256 MB between two different SSDs are shared between up to 8 threads.
+- Files of at least 256 MB between two different SSDs are shared between the threads, so one large file is also copied with many. More than 8 are seldom faster there, because the disk sets the pace.
 - You can choose a number of your own in the settings.
 
 ## How your files are protected
