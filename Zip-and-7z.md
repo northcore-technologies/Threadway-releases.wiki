@@ -19,3 +19,7 @@ Several threads are used, except for solid 7z files. They have to be read from t
 - A file you open from an archive is a read-only copy. Save it somewhere else if you change it.
 - Encrypted archives cannot be opened yet.
 - Names that would end up outside the folder are never unpacked. Threadway tells you when an archive has names that Windows cannot show.
+
+## Disc images
+
+Right-click an iso or img file and choose "Mount". It opens as a drive of its own. Right-click the drive in the sidebar or under This PC and choose "Eject" when you are done. The drive also goes away when the computer restarts.

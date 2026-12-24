@@ -9,7 +9,7 @@ Press Ctrl+T to show the terminal, go to it, or hide it when you are in it. It r
 - When you go to another folder, the terminal goes there. When you type `cd`, the files follow.
 - The terminal is only moved while it waits at an empty prompt.
 - In the terminal every key belongs to PowerShell, so Delete and Ctrl+Z do nothing to your files.
-- Ctrl+C copies selected text, and otherwise stops the command. Ctrl+V and the right mouse button paste.
+- Ctrl+C copies selected text, and otherwise stops the command. Ctrl+V and the right mouse button paste. When text is selected, the right mouse button copies it instead. Copied files are pasted as their paths.
 - Folders on servers and in archives are not followed.
 
 ## Git
